@@ -16,15 +16,15 @@ Before getting started, take a look at zmodem_config.h.  If you are using a Spar
 
 Available commands are displayed when the terminal application connects to the Arduino:
 
-HELP     - Print this list of commands
-DIR      - List files in current working directory - alternate LS
-PWD      - Print current working directory
-CD       - Change current working directory
-DEL file - Delete file - alternate RM
-MD  dir  - Create dir - alternate MKDIR
-RD  dir  - Delete dir - alternate RMDIR
-SZ  file - Send file from Arduino to terminal (* = all files)
-RZ       - Receive a file from terminal to Arduino (Hyperterminal sends this
+HELP     - Print this list of commands  
+DIR      - List files in current working directory - alternate LS  
+PWD      - Print current working directory  
+CD       - Change current working directory  
+DEL file - Delete file - alternate RM  
+MD  dir  - Create dir - alternate MKDIR  
+RD  dir  - Delete dir - alternate RMDIR  
+SZ  file - Send file from Arduino to terminal (* = all files)  
+RZ       - Receive a file from terminal to Arduino (Hyperterminal sends this  
               automatically when you select Transfer->Send File...)   
 
 Most of those are borrowed from DOS/shell functionality and hopefully do not need further explanation.
